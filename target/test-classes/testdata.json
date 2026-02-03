@@ -1,0 +1,10 @@
+{
+  "name": "Aji",
+  "age": 15,
+  "status": true,
+  "address": {
+    "city": "chennai",
+    "state": "tamilnadu
+  },
+  "courses": ["java", "selenium", "python","Api]
+}
